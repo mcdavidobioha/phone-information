@@ -6,7 +6,7 @@ A legacy WordPress plugin that embeds phone hardware specifications in a page or
 
 ## Try it locally
 
-1. Copy this repository into a disposable site's `wp-content/plugins/php-phone-specs-wordpress-plugin/` directory and activate **Phone Specification Database**.
+1. Copy this repository into a disposable site's `wp-content/plugins/phone-specs-wordpress-plugin-php/` directory and activate **Phone Specification Database**.
 2. Add a Shortcode block and enter `[psid brand="BRAND_NAME" slug="MODEL_SLUG"]`, replacing both placeholders with values accepted by the lookup.
 3. Preview the page. The lookup needs outbound network access, and upstream changes may prevent old models from loading.
 
